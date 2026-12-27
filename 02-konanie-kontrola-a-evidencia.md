@@ -70,6 +70,16 @@ Ustanovenie § 14 upravuje vzťah zákona k procesnému predpisu, zásady dokazo
 
 Príklad: Žalobca zaplatí poplatok deň po uplynutí lehoty a vyšší súdny úradník konanie zastaví. V sťažnosti žalobca namieta, že poplatok už zaplatil. Podľa odseku 3 nemožno na túto skutočnosť prihliadnuť, pretože nastala po uplynutí lehoty.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/190/2018](https://obcan.justice.sk/content/public/item/07e57549-20ba-4204-a968-a4bfe48c30be) — 23. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-190-2018.md)
+  > „Ako už bolo vyššie uvedené s účinnosťou od 1. júla 2017 (v zmysle novelizovaných ustanovení zákona č. 71/1992 Zb. zákonom č. 152/2017 Z.z.) je konanie o súdnych poplatkoch vrátane vydania uznesenia o zastavení konania pre nezaplatenie súdneho poplatku, jednoinštančné a vedie sa výlučne na súde prvej inštancie. Proti uzneseniu, ktorým vyšší súdny úradník rozhodol o zastavení konania pre nezaplatenie súdneho poplatku, nie je od 1. júla 2017 prípustné odvolanie, nakoľko v zmysle § 14 ods. 1 zákona č. 71/1992 Zb. sa uznesenie súdu prvej inštancie o zastavení konania pre nezaplatenie súdneho poplatku už nepovažuje za uznesenie o zastavení konania v zmysle § 357 písm. a/ CSP (viď aj R 82/2018).“
+- *NSS SR* [7Ssk/82/2025](https://obcan.justice.sk/content/public/item/4992389e-f2b2-4282-9a0e-29f0f914afb8) — 28. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-82-2025.md)
+  > „Od 1. júna 2023 v Civilnom sporovom poriadku, ale aj v zákone č. 757/2004 Z. z. chýbajú ustanovenia, ktoré by upravovali funkčnú príslušnosť súdu na rozhodovanie o odvolaniach proti rozhodnutiam novozriadených správnych súdov vydaných vo veciach súdnych poplatkov za použitia Civilného sporového poriadku v zmysle § 14 ods. 1 zákona č. 71/1992 Zb. Tu však ide o zjavne nezamýšľanú medzeru v zákone“
+  >
+  > „Túto medzeru treba vyplniť analógiou s postavením tunajšieho súdu ako kasačného súdu v zmysle cit. § 8a ods. 1 zákona č. 757/2004 Z. z. Hoci je kasačná sťažnosť mimoriadnym opravným prostriedkom, najvyšší správny súd o nej rozhoduje už v druhej inštancii, teda v podobnom postavení, v akom podľa Civilného sporového poriadku rozhoduje odvolací súd.“
+  *Poznámka:* Najvyšší správny súd tu preberá svoj skorší záver zo sp. zn. 7Svk/7/2024.
+
 ### § 14a — Vzťah k medzinárodným zmluvám
 
 **Znenie predpisu:**

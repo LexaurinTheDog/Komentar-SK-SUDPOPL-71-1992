@@ -192,6 +192,13 @@ Ide o čisto technické prechodné pravidlo, ktorého účelom bolo umožniť vy
 
 Príklad: Poplatník, ktorý mal kolkovú známku zakúpenú v máji 2014, ňou mohol v novembri 2014 uhradiť poplatok za vyhotovenie odpisu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8ECdo/12/2018](https://obcan.justice.sk/content/public/item/2d69340f-9255-4e0c-8746-40baf4a78398) — 29. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8ECdo-12-2018.md)
+  > „Poplatky bolo možné platiť kolkovými známkami až do uplynutia intertemporálnej lehoty uvedenej v § 18d ZoSP k úpravám účinným od 1. júla 2014.“
+  >
+  > „Zákon č. 264/2008 Z. z. o kolkových známkach a o zmene a doplnení niektorých zákonov síce neobsahoval definíciu kolkových známok, je však nepochybné, že kolková známka bola cenina, úradná známka vydaná štátom určená na platenie niektorých úkonov štátnych orgánov. Predstavovala doklad o zaplatení poplatku do štátneho rozpočtu.“
+
 ### § 18e — Prechodné ustanovenie k úpravám účinným od 1. januára 2016
 
 **Znenie predpisu:**
