@@ -8,7 +8,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 16 rozhodnutí,
 |---|---|---|---|---|---|
 | NS SR | [1Obo/1/2017](NS-SR-1Obo-1-2017.md) | 31. 5. 2017 | uznesenie | § 4 | [NS-SR-1Obo-1-2017.md](NS-SR-1Obo-1-2017.md) |
 | NS SR | [1Obo/23/2016](NS-SR-1Obo-23-2016.md) | 12. 8. 2016 | rozsudok | § 2 | [NS-SR-1Obo-23-2016.md](NS-SR-1Obo-23-2016.md) |
-| NS SR | [1Sžd/35/2012](NS-SR-1Sžd-35-2012.md) | 28. 2. 2013 | rozsudok | § 11 | [NS-SR-1Sžd-35-2012.md](NS-SR-1Sžd-35-2012.md) |
+| NS SR | [1Sžd/35/2012](NS-SR-1Sžd-35-2012.md) | 28. 2. 2013 | uznesenie | § 11 | [NS-SR-1Sžd-35-2012.md](NS-SR-1Sžd-35-2012.md) |
 | NS SR | [3Cdo/190/2018](NS-SR-3Cdo-190-2018.md) | 23. 5. 2019 | uznesenie | § 14 | [NS-SR-3Cdo-190-2018.md](NS-SR-3Cdo-190-2018.md) |
 | NS SR | [3Sži/42/2014](NS-SR-3Sži-42-2014.md) | 19. 1. 2016 | uznesenie | § 10 | [NS-SR-3Sži-42-2014.md](NS-SR-3Sži-42-2014.md) |
 | NS SR | [5Co/4/2014](NS-SR-5Co-4-2014.md) | 9. 11. 2016 | uznesenie | § 1 | [NS-SR-5Co-4-2014.md](NS-SR-5Co-4-2014.md) |

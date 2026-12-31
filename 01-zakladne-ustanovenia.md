@@ -77,6 +77,14 @@ Príklad: Zamestnanec oslobodený podľa § 4 ods. 2 písm. d) uspeje so žalobo
   >
   > „keďže žalobca (ako poplatník súdneho poplatku za podanú žalobu) je oslobodený od súdneho poplatku (ust. § 2 ods. 2 zákona č. 71/1992 Zb.), jeho žalobe krajský súd v celom rozsahu vyhovel a zároveň žalovaný (ako neúspešná strana v spore) nie je oslobodený od platenia súdnych poplatkov ( § 4 ods. 2 zákona č. 71/1992 Zb.).“
 
+**Úspech oslobodeného navrhovateľa.** Krajský súd zistil, že navrhovateľovi priznal oslobodenie právoplatným uznesením a návrhu v celom rozsahu vyhovel. U odporcu nezistil zákonné ani súdom priznané oslobodenie. Podľa odseku 2 preto uložil zaplatiť poplatok odporcovi.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Poplatok pri úspechu oslobodeného správcu.** Žalobca vystupoval ako správca konkurznej podstaty, bol oslobodený od poplatku za návrh a v konaní uspel. Krajský súd pri preskúmaní výroku o poplatku zohľadnil aj to, že žalovaný oslobodený nebol. Potvrdil mu preto povinnosť zaplatiť 42 eur podľa odseku 2 (body 26 a 27).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
+
 ### § 3 — Príslušnosť
 
 **Znenie predpisu:**
@@ -252,6 +260,42 @@ Príklad: Spotrebiteľ žaluje predávajúceho o vrátenie kúpnej ceny chybnéh
   > „Najvyšší súd poukazuje aj na stanovisko obchodnoprávneho kolégia Najvyššieho súdu Slovenskej republiky sp. zn. Obpj 1/2010 zo dňa 23. 11. 2010, ktorým zaujal zjednocujúci výklad k ustanoveniu § 4 ods. 2 písm. o/ ZoSP (v roku 2010 išlo o výklad totožného ustanovenia v zákone formulovaného pod písmenom m/ citovaného ustanovenia ZoSP) tak, že “správca konkurznej podstaty ustanovený do funkcie podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov nie je oslobodený od poplatku v zmysle ust. § 4 ods. 2 písm. m) zákona č. 71/1992 Zb. o súdnych poplatkoch a poplatku za výpis z registra trestov v znení neskorších predpisov“.“
   *Poznámka:* Týka sa správcov ustanovených podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní; označenie písmena podľa znenia v čase rozhodnutia.
 
+**Oslobodenie správcu konkurznej podstaty podľa odseku 2 písm. p)**
+
+Správkyňa v mene úpadcu napadla rozhodnutie daňového orgánu. Ústavný súd skúmal, čo by úspech žaloby znamenal pre konkurznú podstatu. Odstránenie finančnej povinnosti úpadcu by malo na podstatu priamy dosah. Správny súd preto nemohol odoprieť oslobodenie len preto, že išlo o správne súdnictvo. Od tejto otázky treba odlíšiť výslovnú zákonnú výnimku pre pohľadávky postúpené na úpadcu po vyhlásení konkurzu.
+
+*ÚS SR, nález II. ÚS 367/2026 z 31. 8. 2026, [ECLI:SK:USSR:2026:2.US.367.2026.2](https://www.ustavnysud.sk/docDownload/a305b44a-170a-4051-bdfe-763e3e631f4f), body 23 až 29.*
+
+**Postavenie spotrebiteľa podľa odseku 2 písm. v)**
+
+V konaní Okresného súdu Senica sp. zn. 5C/7/2022 ústavný súd zrušil dve po sebe vydané uznesenia. V prvom náleze vysvetlil, prečo pôvod verejných prostriedkov na výstavbu nájomných bytov sám osebe nerieši otázku spotrebiteľskej povahy vzťahu. Pre posúdenie boli dôležité aj tvrdenia o preddavkoch, splácaní kúpnej ceny v nájomnom a dohodách o budúcej kúpe.
+
+*ÚS SR, nález I. ÚS 498/2023 z 29. 2. 2024, [ECLI:SK:USSR:2024:1.US.498.2023.1](https://www.ustavnysud.sk/docDownload/977074b1-7722-45ff-9d97-bed1bb517031), body 23 až 26.*
+
+Po vrátení veci okresný súd opäť nedostatočne vysvetlil, prečo oslobodenie nepriznal. Pri posudzovaní postavenia dodávateľa nemohol vychádzať výlučne z vnútroštátneho vymedzenia podnikania. Mal sa vyrovnať aj s judikatúrou Súdneho dvora EÚ, na ktorú sťažovatelia poukázali. Zrušenie uznesenia pre nedostatky odôvodnenia samo osebe neznamená priznanie oslobodenia všetkým nájomcom.
+
+*ÚS SR, nález IV. ÚS 87/2026 z 16. 6. 2026, [ECLI:SK:USSR:2026:4.US.87.2026.2](https://www.ustavnysud.sk/docDownload/dd9207bc-5b82-4ef2-8984-610b35071988), body 17 až 23.*
+
+**Odlišný výsledok v tom istom spise.** Uznesenie okresného súdu z 29. júla 2025 sa týkalo poplatkov za návrh na neodkladné opatrenie a za odvolanie proti jeho zamietnutiu. O návrhu už súd rozhodol, keď uložil povinnosť zaplatiť poplatok. Na rozdiel od zastavenia konania o žalobe tak poplatok nebránil prejednaniu návrhu. Ústavný súd považoval odôvodnenie postavenia žalovaného v tomto uznesení za dostatočné a sťažnosť odmietol ako zjavne neopodstatnenú.
+
+*ÚS SR, uznesenie III. ÚS 102/2026 z 12. 2. 2026, [ECLI:SK:USSR:2026:3.US.102.2026.1](https://www.ustavnysud.sk/docDownload/4b7d7498-3fb4-4028-8b2a-111c0a38a7d5), body 15 až 18.*
+
+**Samostatné posúdenie postavenia odporcu.** Pri rozhodovaní o poplatku podľa § 2 ods. 2 krajský súd osobitne preveril, či sa na neúspešného odporcu vzťahuje osobné oslobodenie podľa odseku 2 alebo či mu súd priznal oslobodenie podľa vtedajšieho § 138 OSP. Ani jednu z týchto okolností nezistil.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Dva odlišné dôvody oslobodenia.** Pri súkromnej pôžičke bez účasti dodávateľa krajský súd vylúčil vtedajšie zákonné oslobodenie spotrebiteľa. Poplatkové uznesenie napriek tomu zrušil, lebo okresný súd medzičasom obom žalobcom individuálne priznal úplné oslobodenie so spätným účinkom (body 13 až 19).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 9. 2020, [14Co/48/2020](https://obcan.justice.sk/content/public/item/12e2f162-376f-43af-8d94-a0a8c1c0c320), ECLI:SK:KSBB:2020:6715203894.1.*
+
+**Dosah vecného oslobodenia.** V konaní o náhrade škody spôsobenej pri výkone verejnej moci krajský súd vychádzal zo znenia účinného do 30. septembra 2012. Vecné oslobodenie nevztiahol na samostatne spoplatnenú námietku zaujatosti. Od neho odlíšil možnosť individuálneho oslobodenia podľa vtedajšieho procesného predpisu.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 28. 2. 2013, [9Co/51/2013](https://obcan.justice.sk/content/public/item/a1ab62db-cbcc-4ed4-927d-bdb1e5a447bc), ECLI:SK:KSBA:2013:1512223669.1.*
+
+**Samostatný poplatok a samostatné konanie.** Najvyšší súd vysvetlil, že z vylúčenia poplatku za námietku zaujatosti z rozsahu vecného oslobodenia nevyplýva, že by krajský súd považoval námietku za návrh na začatie osobitného konania. Pri skúmaní prípustnosti dovolania ponechal otvorené, či žalobkyňa námietku skutočne vzniesla.
+
+*Najvyšší súd SR, uznesenie zo dňa 12. 6. 2013, [7Cdo/121/2013](https://obcan.justice.sk/content/public/item/f3ac3249-2e5e-4bc4-98f1-28ffc8a6ddb3), ECLI:SK:NSSR:2013:1512223669.1.*
+
 ### § 5 — Vznik a zánik poplatkovej povinnosti
 
 **Znenie predpisu:**
@@ -299,6 +343,14 @@ Príklad: Žalobca podá žalobu o zaplatenie 10 000 eur; povinnosť zaplatiť p
 - *NS SR* [7Cdo/256/2014](https://www.nsud.sk/data/att/287/624935.396f63.pdf) — 22. 7. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-256-2014.md)
   > „K tvrdeniu navrhovateľa, že v roku 2006 podal návrh na začatie konania na súde, o ktorom má súd konať a vo veci rozhodnúť je potrebné uviesť, že poplatková povinnosť navrhovateľovi vzniká podaním návrhu (§ 5 ods. 1 písm. a/ zákona č. 71/1992 Zb. o súdnych poplatkoch a poplatku za výpis z registra trestov v znení neskorších zákonov) a preto je potrebné konštatovať, že navrhovateľ už dňom podania návrhu v roku 2006 mal poplatkovú povinnosť, ktorú bol povinný splniť v danom čase a nielen až na výzvu súdu.“
 
+**Rozhodný čas pre majetkové pomery.** Ústavný súd pri posúdení zastavenia dovolacieho konania spojil vznik poplatkovej povinnosti s podaním dovolania. K tomuto okamihu mala žiadateľka preukázať pomery odôvodňujúce oslobodenie. Osobitne súd pripustil individuálne posúdenie nepredvídateľnej objektívnej zmeny (body 22 a 27).
+
+*Ústavný súd SR, uznesenie zo dňa 12. 2. 2026, [III. ÚS 101/2026](https://www.ustavnysud.sk/docDownload/d11e955f-992a-4ceb-a0c5-7facf80719d0).*
+
+**Obsah žiadosti o prikázanie veci.** Navrhovateľ žiadal prikázať vec inému súdu, pretože všetkých sudcov príslušného súdu považoval za vylúčených pre ich vzťah k veci a účastníkom. Krajský súd v tom videl vznesenie námietky zaujatosti a s týmto úkonom spojil vznik poplatkovej povinnosti 66 eur podľa vtedajšej položky 17a.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 28. 2. 2013, [9Co/51/2013](https://obcan.justice.sk/content/public/item/a1ab62db-cbcc-4ed4-927d-bdb1e5a447bc), ECLI:SK:KSBA:2013:1512223669.1.*
+
 ### § 6 — Sadzba poplatku
 
 **Znenie predpisu:**
@@ -338,6 +390,16 @@ Príklad: Žaloba v hodnote 4 000 eur podaná do elektronickej schránky súdu: 
 - *NS SR* [6Sžo/3/2017](https://obcan.justice.sk/content/public/item/937074eb-2e75-483b-a050-24868de027be) — 23. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-3-2017.md)
   > „Navyše, pokiaľ by mal zákonodarca v úmysle oslobodiť odvolacie konanie vo veci správnej žaloby od platenia súdnych poplatkov, nevyhnutne by táto skutočnosť bola výslovne uvedená medzi výnimkami obsiahnutými v § 4 zákona č. 71/1992 Zb., ktorý taxatívne vymenúva konania (ods. 1) a osoby (ods. 2) oslobodené od platenia súdneho poplatku. Ďalej z § 6 ods. 2 zákona č. 71/1992 Z. z. vyplýva, že poplatok podľa rovnakej sadzby sa vyberá i v odvolacom konaní vo veci samej.“
   *Poznámka:* Rozhodnutie sa týka odvolania v správnom súdnictve podľa O.s.p.; podľa SSP je opravným prostriedkom kasačná sťažnosť.
+
+**Počet spoplatnených nárokov a zníženie za elektronické podanie**
+
+Pri žalobe o určenie neplatnosti závetu a o určenie, že žalobkyňa je dedičkou, by súd aj pri rozhodovaní o druhom návrhu musel skúmať platnosť závetu. Ústavný súd vzhľadom na vzájomnú podmienenosť nárokov dospel k záveru, že žalobkyňa mala zaplatiť jeden poplatok. Doklad o jeho úhrade už predložila. Z výzvy sa nedalo zistiť, že súd spoplatnil každý nárok osobitne. Vysvetlenie až v uznesení o zastavení konania prišlo neskoro.
+
+*ÚS SR, nález III. ÚS 78/2024 z 19. 12. 2024, [ECLI:SK:USSR:2025:3.US.78.2024.1](https://www.ustavnysud.sk/docDownload/2831a6d2-7bc2-4ebc-896e-196bb2d960e4), body 25 až 27.*
+
+Inú otázku riešil ústavný súd pri jednej elektronickej žalobe s piatimi nárokmi. Nad rámec dôvodov nevyhovenia sťažnosti vysvetlil, prečo sa zníženie podľa odseku 3 uplatnilo raz zo súčtu čiastkových poplatkov. Žalobca vykonal jeden procesný úkon. Vtedajší limit zníženia bol 70 eur. Článok I zákona č. 530/2023 Z. z. ho od 1. apríla 2024 zmenil na 50 eur.
+
+*ÚS SR, nález I. ÚS 266/2022 z 1. 12. 2022, [ECLI:SK:USSR:2023:1.US.266.2022.1](https://www.ustavnysud.sk/docDownload/0bd65abb-08f3-4ae3-8a3c-ed2cb92554f2), body 18 až 26.*
 
 ### § 7 — Základ poplatku pri percentnej sadzbe
 
@@ -390,6 +452,10 @@ Príklad: Žalobca žaluje o 12 345,67 eura istiny a úroky z omeškania. Zákla
 - *NS SR* [7Cdo/58/2014](https://www.nsud.sk/data/att/3a0/661844.f7ee9f.pdf) — 24. 6. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-58-2014.md)
   > „Aj podľa názoru Najvyššieho súdu Slovenskej republiky, ktorý je zhodný s názorom odvolacieho súdu, sa v danom prípade takto pevnou sumou vyčíslené príslušenstvo pohľadávky zahŕňa do základu pre výpočet súdneho poplatku.“
   *Poznámka:* Išlo o kapitalizovaný úrok z omeškania, ktorý žalobca v návrhu vyčíslil pevnou sumou popri istine.
+
+**Základ poplatku v peňažnom spore.** Hoci súd priznal aj úrok z omeškania a náhradu trov, pri výpočte poplatku podľa odseku 1 vychádzal zo sumy 100 898,22 eura. Výrok určil poplatok 6 053,50 eura. Ide o údaj z rozsudku z roku 2015.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
 
 ### § 7a — Zaokrúhľovanie poplatku
 
@@ -506,6 +572,24 @@ Príklad: Advokát podá elektronicky žalobu a poplatok uhradí bezhotovostným
   >
   > „mal správny súd, ako vecne príslušný na rozhodovanie o súdnych poplatkoch v zmysle § 9 ods. 9 zákona č. 71/1992 Zb. o súdnych poplatkoch a poplatku za výpis z registra trestov v účinnom znení (ďalej len „ZoSP") preveriť, kedy bola zo strany sťažovateľa platba za predmetný súdny poplatok odoslaná, a v prípade zistenia oneskoreného zaplatenia súdneho poplatku postupovať podľa § 10 ods. 1 ZoSP, a teda konanie zastaviť pre nezaplatenie súdneho poplatku včas.“
 
+**Ako súd priradí platbu ku konkrétnej veci**
+
+**Špecifický symbol.** Poplatok prišiel na určený účet. Poučenie upozorňovalo na chybu vo variabilnom symbole a na uplynutie platnosti platobného predpisu. Súd nevysvetlil, prečo nesprávny špecifický symbol bránil priradeniu platby, keď skoršiu platbu priradil aj bez tohto údaja.
+
+*ÚS SR, nález III. ÚS 647/2022 z 16. 2. 2023, [ECLI:SK:USSR:2023:3.US.647.2022.1](https://www.ustavnysud.sk/docDownload/2b2d04c9-949c-4246-8ed6-f46e3d8de5a4), body 17 a 18.*
+
+**Spisová značka.** Ústavný súd porovnal potvrdenie SEPA o pripísaní sumy na účet súdu s avízom zahraničnej poisťovne. Spolu umožňovali určiť, ktorej veci sa úhrada týkala, aj keď údaj na potvrdení smeroval k inej spisovej značke. Vrátenie platby bankou bez konzultácie so súdom za týchto okolností nemohlo ísť na ťarchu sťažovateľky.
+
+*ÚS SR, nález II. ÚS 545/2022 z 10. 5. 2023, [ECLI:SK:USSR:2023:2.US.545.2022.1](https://www.ustavnysud.sk/docDownload/107ad00e-c0d6-4e5c-8734-54a6a6204e19), body 40 až 44.*
+
+**Variabilný symbol.** Správny súd vedel o včasnej úhrade na určený účet. Zastavenie konania len pre zjavný omyl vo variabilnom symbole považoval ústavný súd za formalistické. V bode 23 odkázal aj na uznesenie Najvyššieho správneho súdu SR sp. zn. 2Sfk/121/2022 rozobraté pri § 10.
+
+*ÚS SR, nález II. ÚS 333/2023 z 24. 10. 2023, [ECLI:SK:USSR:2023:2.US.333.2023.2](https://www.ustavnysud.sk/docDownload/2edfe77c-8098-48f0-bea3-8adddac5f16e), body 19 a 21 až 24.*
+
+**Hranica možnosti priradiť platbu.** Pri úhrade z októbra 2025 poplatník uviedol len meno a chybné priezvisko. Chýbal variabilný symbol aj iný údaj, podľa ktorého by bolo možné platbu jednoznačne priradiť. Prevádzkovateľ systému ju automaticky vrátil a súd o nej do konca lehoty nevedel. Ústavný súd výslovne odlíšil vec II. ÚS 545/2022 a sťažnosť odmietol. Vychádzal zo znenia § 9 účinného do 30. novembra 2025.
+
+*ÚS SR, uznesenie III. ÚS 368/2026 z 18. 6. 2026, [ECLI:SK:USSR:2026:3.US.368.2026.1](https://www.ustavnysud.sk/docDownload/1f6eeab1-096b-4412-a4ce-b9f8def516db), body 12 až 17.*
+
 ### § 10 — Následky nezaplatenia poplatku
 
 **Znenie predpisu:**
@@ -534,7 +618,7 @@ Príklad: Advokát podá elektronicky žalobu a poplatok uhradí bezhotovostným
 
 *Poznámka pod čiarou:* [3f] Zákon č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov.
 
-Ustanovenie § 10 upravuje procesné následky nezaplatenia poplatku. Ide o hlavný donucovací mechanizmus zákona, ktorý pri návrhových poplatkoch nahrádza vymáhanie: kto nezaplatí, nedosiahne prejednanie svojho návrhu.
+Ak poplatník nezaplatí poplatok v lehote určenej vo výzve podľa odseku 1, súd pred zastavením konania skúma, či zastaveniu nebráni niektorá z výnimiek podľa odseku 2.
 
 **Odsek 1** ukladá súdu, ak nebol zaplatený poplatok splatný podaním žaloby, návrhu na začatie konania, dovolania alebo kasačnej sťažnosti, vyzvať poplatníka na zaplatenie v určenej lehote, spravidla desaťdňovej, a poučiť ho o následkoch. Ak poplatník nezaplatí ani v tejto lehote, súd konanie **zastaví**. Výzva s poučením je podmienkou zastavenia; bez nej by zastavenie nebolo zákonné. Odvolanie medzi uvedenými podaniami nie je – nezaplatenie poplatku za odvolanie nevedie k zastaveniu odvolacieho konania a poplatok sa vymáha (porov. aj prechodné § 18a ods. 2).
 
@@ -546,7 +630,9 @@ Ustanovenie § 10 upravuje procesné následky nezaplatenia poplatku. Ide o hlav
 
 Osobitné pravidlá pre upomínacie a exekučné konanie obsahujú § 11c a § 11d, ktoré výzvu nahrádzajú automatizovaným oznámením a neprihliadnutím na návrh po 15 dňoch. Proti rozhodnutiu o zastavení konania možno podať sťažnosť, v ktorej nemožno namietať skutočnosti, ktoré nastali po uplynutí lehoty na zaplatenie (§ 14 ods. 3).
 
-Príklad: Žalobca nezaplatí poplatok ani v lehote určenej výzvou a súd konanie zastaví. Ak žalobca preukáže, že poplatok zaplatil v posledný deň lehoty a platba sa súdu iba oneskorene priradila, súd prvej inštancie uznesenie o zastavení zruší podľa odseku 3.
+**Príklad z rozhodovacej praxe k odseku 3.** Poplatník pri zadávaní variabilného symbolu nahradil jednu číslicu inou. Na určený účet zaplatil v desaťdňovej lehote a ostatné údaje uviedol správne. Kasačný súd zrušil uznesenie o zastavení konania a vec vrátil krajskému súdu.
+
+*Najvyšší správny súd SR, uznesenie 2Sfk/121/2022 z 27. 2. 2023, [ECLI:SK:NSSSR:2023:7022200297.1](https://obcan.justice.sk/content/public/item/8410eae6-6aa1-48d9-910e-ae5037506a27), body 7 až 10.*
 
 **Judikatúra (z miestnych zdrojov):**
 
@@ -556,6 +642,28 @@ Príklad: Žalobca nezaplatí poplatok ani v lehote určenej výzvou a súd kona
 - *NS SR* [6Sžfk/17/2018](https://obcan.justice.sk/content/public/item/9e29bb39-27e9-4351-a31c-d6cfd575e848) — 28. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Sžfk-17-2018.md)
   > „Kasačný súd uvádza, že v čase zaplatenia súdneho poplatku (24.02.2017) právna úprava ustanovenia § 10 ods. 3 zákona č. 71/1992 Zb. umožňovala zaplatiť súdny poplatok do konca lehoty na podanie odvolania voči uzneseniu prvoinštančného súdu o zastavení konania. Uvedené ustanovenie síce uvádza ako opravný prostriedok len odvolanie a nie aj kasačnú sťažnosť, ale odporovalo by ústavne konformnému výkladu čl. 152 ods. 4 Ústavy Slovenskej republiky, aby sa právny režim odvolania v zmysle § 10 ods. 3 prvá veta zákona č. 71/1992 Zb. nevzťahoval aj na kasačnú sťažnosť, pretože v tom čase podľa SSP už bolo odvolanie nahradené kasačnou sťažnosťou.“
   *Poznámka:* Rozhodnutie sa týka znenia § 10 ods. 3 pred novelou zákonom č. 152/2017 Z. z. účinnou od 1. 7. 2017.
+
+**Kedy už správny súd začal konať vo veci samej podľa odseku 2 písm. a)**
+
+„Rozhodnutie správneho súdu o priznaní odkladného účinku správnej žalobe podľa § 185 písm. a) SSP má charakter úkonu vo veci samej a ako také bráni zastaveniu konania podľa § 10 ods. 1 zákona o súdnych poplatkoch.“
+
+*ÚS SR, nález III. ÚS 231/2018 z 18. 9. 2018, [ECLI:SK:USSR:2018:3.US.231.2018.2](https://www.ustavnysud.sk/docDownload/619a0c74-9bf1-44ee-a682-dab0d3874de0), body 33 a 34, citovaný bod 34.*
+
+Rovnakú prekážku zastavenia konania ústavný súd zistil aj pri zamietnutí návrhu na priznanie odkladného účinku. Rozhodujúce bolo, že súd sa už musel zaoberať vecou bez ohľadu na výsledok posúdenia návrhu.
+
+*ÚS SR, nález I. ÚS 587/2024 z 19. 12. 2024, [ECLI:SK:USSR:2025:1.US.587.2024.1](https://www.ustavnysud.sk/docDownload/00d0f4f9-f56b-485b-869a-bceadaf531e6), body 32 a 33.*
+
+V ďalšej veci ústavný súd poukázal aj na vyžiadanie vyjadrenia žalovaného k správnej žalobe. Správny orgán sa k žalobe vecne vyjadril. Ak súd už začal konať vo veci samej, zákaz zastaviť konanie pre nezaplatenie poplatku neznamená oslobodenie od poplatku. Nezaplatený poplatok možno vymáhať.
+
+*ÚS SR, nález II. ÚS 132/2025 z 14. 5. 2025, [ECLI:SK:USSR:2025:2.US.132.2025.2](https://www.ustavnysud.sk/docDownload/df5d3538-d106-4cf1-9cda-1a75a383ec3f), body 30 až 35.*
+
+**Príprava kasačného konania.** Ak krajský súd doručí kasačnú sťažnosť žalovanému na vyjadrenie pred jej predložením Najvyššiemu správnemu súdu SR, plní prípravnú úlohu. Vo veci samej má o kasačnej sťažnosti konať kasačný súd. Ústavný súd preto na tento postup nevztiahol záver z nálezu III. ÚS 231/2018 o konaní o správnej žalobe.
+
+*ÚS SR, uznesenie III. ÚS 340/2023 z 29. 6. 2023, [ECLI:SK:USSR:2023:3.US.340.2023.1](https://www.ustavnysud.sk/docDownload/81891b32-0853-4fbc-a618-8f9992792305), body 7 až 11.*
+
+**Včasná žiadosť a výsledok konania o nej.** Ústavný súd akceptoval výklad, podľa ktorého prekážka zastavenia podľa odseku 2 písm. e) vyžadovala priznanie oslobodenia na základe včasnej žiadosti. Prvá žiadosť bola právoplatne zamietnutá a poplatok za dovolanie zostal nezaplatený. Opakovanou žiadosťou sa za zistených okolností nedal otvoriť prieskum skoršieho zamietnutia (body 21 až 27).
+
+*Ústavný súd SR, uznesenie zo dňa 12. 2. 2026, [III. ÚS 101/2026](https://www.ustavnysud.sk/docDownload/d11e955f-992a-4ceb-a0c5-7facf80719d0).*
 
 ### § 11 — Vrátenie poplatku
 
@@ -619,7 +727,7 @@ Príklad: Žalobca zaplatí poplatok 1 200 eur a pred prvým pojednávaním vezm
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Sžd/35/2012](https://obcan.justice.sk/content/public/item/a1b6f713-dae0-4bbe-8f01-47a34a4305f6) — 28. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžd-35-2012.md)
+- *NS SR* [1Sžd/35/2012](https://obcan.justice.sk/content/public/item/a1b6f713-dae0-4bbe-8f01-47a34a4305f6) — 28. 2. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžd-35-2012.md)
   > „V danom prípade žalobcovi vzniklo právo na vrátenie súdneho poplatku v zmysle § 11 ods. 3, 4 zákona o súdnych poplatkoch, pretože ešte nedošlo k meritórnemu prejednávaniu veci.“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 11 ods. 3 a 4 účinného v čase rozhodovania (konanie o preskúmaní rozhodnutia orgánu verejnej správy podľa O.s.p.).
 
