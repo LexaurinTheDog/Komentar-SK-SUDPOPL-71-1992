@@ -81,7 +81,7 @@ Vyťažených bolo 17 judikatúrnych téz z 16 miestnych rozhodnutí.
 
 ### [§ 11 — Vrátenie poplatku](01-zakladne-ustanovenia.md)
 
-- *NS SR* [1Sžd/35/2012](judikatura/NS-SR-1Sžd-35-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/a1b6f713-dae0-4bbe-8f01-47a34a4305f6)) — 28. 2. 2013, rozsudok, citovaná pasáž
+- *NS SR* [1Sžd/35/2012](judikatura/NS-SR-1Sžd-35-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/a1b6f713-dae0-4bbe-8f01-47a34a4305f6)) — 28. 2. 2013, uznesenie, citovaná pasáž
   > „V danom prípade žalobcovi vzniklo právo na vrátenie súdneho poplatku v zmysle § 11 ods. 3, 4 zákona o súdnych poplatkoch, pretože ešte nedošlo k meritórnemu prejednávaniu veci.“
 
 ### [§ 14](02-konanie-kontrola-a-evidencia.md)

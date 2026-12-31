@@ -80,6 +80,18 @@ Príklad: Žalobca zaplatí poplatok deň po uplynutí lehoty a vyšší súdny 
   > „Túto medzeru treba vyplniť analógiou s postavením tunajšieho súdu ako kasačného súdu v zmysle cit. § 8a ods. 1 zákona č. 757/2004 Z. z. Hoci je kasačná sťažnosť mimoriadnym opravným prostriedkom, najvyšší správny súd o nej rozhoduje už v druhej inštancii, teda v podobnom postavení, v akom podľa Civilného sporového poriadku rozhoduje odvolací súd.“
   *Poznámka:* Najvyšší správny súd tu preberá svoj skorší záver zo sp. zn. 7Svk/7/2024.
 
+**Čas úhrady a čas preukázania úhrady podľa odseku 3**
+
+Do 30. júna 2017 umožňoval § 10 ods. 3 zaplatiť poplatok do konca lehoty na podanie odvolania. Od 1. júla 2017 viaže zrušenie uznesenia z dôvodu zaplatenia na úhradu v lehote určenej súdom podľa § 10 ods. 1. Tá istá novela doplnila § 14 ods. 3 (čl. II body 4 a 7 zákona č. 152/2017 Z. z.). Ústavný súd nevyhovel sťažnosti vo veci, v ktorej bol poplatok zaplatený až po uplynutí lehoty určenej vo výzve.
+
+*ÚS SR, nález III. ÚS 365/2022 z 20. 12. 2022, [ECLI:SK:USSR:2023:3.US.365.2022.1](https://www.ustavnysud.sk/docDownload/bbc00841-f800-4641-90e6-b0a7425a4de0), body 23 až 28.*
+
+Pri posudzovaní dokladu predloženého so sťažnosťou treba rozlíšiť, či preukazuje platbu uskutočnenú až po lehote, alebo objasňuje, ku ktorej veci patrila včasná úhrada. Druhú situáciu ilustruje uznesenie Najvyššieho správneho súdu SR sp. zn. 2Sfk/121/2022 pri § 10 a nález II. ÚS 333/2023 pri § 9.
+
+**Časová hranica námietok.** Obmedzenie podľa odseku 3 použil Ústavný súd ako podporný argument pri posudzovaní sťažnosti proti zastaveniu dovolacieho konania. V tomto konaní mestský súd nemohol prehodnotiť právoplatné rozhodnutie o nepriznaní oslobodenia od poplatku (body 24 až 26).
+
+*Ústavný súd SR, uznesenie zo dňa 12. 2. 2026, [III. ÚS 101/2026](https://www.ustavnysud.sk/docDownload/d11e955f-992a-4ceb-a0c5-7facf80719d0).*
+
 ### § 14a — Vzťah k medzinárodným zmluvám
 
 **Znenie predpisu:**

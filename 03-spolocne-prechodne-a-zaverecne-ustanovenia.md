@@ -211,6 +211,10 @@ Oproti starším prechodným ustanoveniam pribudla podmienka, že konanie nesmie
 
 Príklad: Konanie začaté v roku 2015 a skončené rozsudkom v roku 2016 sa z hľadiska poplatku za návrh posúdi podľa predpisov účinných do 31. decembra 2015.
 
+**Žaloba z roku 2015 a neskoršie vyrubenie.** Žalobcovia podali žalobu 30. marca 2015, súd poplatok vyrubil až 4. februára 2016. Pri posudzovaní zákonného oslobodenia preto krajský súd na základe prechodného ustanovenia vychádzal zo znenia účinného do 31. decembra 2015 (body 8, 9 a 13).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 9. 2020, [14Co/48/2020](https://obcan.justice.sk/content/public/item/12e2f162-376f-43af-8d94-a0a8c1c0c320), ECLI:SK:KSBB:2020:6715203894.1.*
+
 ### § 18f — Prechodné ustanovenie k úpravám účinným od 1. júla 2016
 
 **Znenie predpisu:**
